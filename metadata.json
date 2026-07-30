@@ -1,0 +1,6 @@
+{
+  "name": "Egg Attack 😂🥚",
+  "description": "A hilarious casual egg-throwing prank game where you throw cartoon eggs at a moving friend face target!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
